@@ -1,55 +1,42 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
 <meta charset="UTF-8">
-<title>UltraWeb - Criação de Sites Profissionais</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UltraWeb — Sites Profissionais</title>
 <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
 <header>
   <h1>UltraWeb</h1>
   <p>Transformamos sua ideia em um site profissional que trabalha para você 24 horas por dia.</p>
-  <a class="btn-whatsapp" 
-     href="https://wa.me/+5549999109414?text=Olá!%20Quero%20criar%20um%20site%20com%20a%20UltraWeb."
-     target="_blank">
-    Solicitar Orçamento
-  </a>
+  <a class="btn" href="#contato">Solicitar orçamento</a>
 </header>
 
-<section class="servicos reveal">
-  <div class="servico">
-    <h3>Sites Profissionais</h3>
-    <p>Sites modernos, rápidos e feitos para converter visitantes em clientes.</p>
-  </div>
-
-  <div class="servico">
-    <h3>Landing Pages</h3>
-    <p>Páginas de vendas criadas para gerar contatos e pedidos todos os dias.</p>
-  </div>
-
-  <div class="servico">
-    <h3>Manutenção & Suporte</h3>
-    <p>Seu site sempre atualizado, seguro e funcionando perfeitamente.</p>
+<section class="servicos">
+  <h2>O que fazemos</h2>
+  <div class="cards">
+    <div class="card">💻 Sites Profissionais</div>
+    <div class="card">🚀 Landing Pages</div>
+    <div class="card">🛠 Manutenção & Suporte</div>
   </div>
 </section>
 
-<section id="contato" class="reveal">
+<section class="contato" id="contato">
   <h2>Fale com a UltraWeb</h2>
-
-  <form id="contato-form" onsubmit="enviarWhats(event)">
+  <form onsubmit="enviarWhats(event)">
     <input type="text" id="nome" placeholder="Seu nome" required>
     <input type="email" id="email" placeholder="Seu email" required>
     <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
     <button type="submit">Enviar mensagem</button>
   </form>
-
-  <p class="email-contato">📧 ultraweb00@gmail.com</p>
 </section>
 
 <footer>
-  <p>© 2025 - UltraWeb | Todos os direitos reservados</p>
+  <p>📧 ultraweb00@gmail.com</p>
+  <p>© 2026 — UltraWeb. Todos os direitos reservados.</p>
 </footer>
 
 <script src="script.js"></script>
