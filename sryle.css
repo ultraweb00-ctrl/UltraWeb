@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #003973, #005fa3);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.servicos {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.servico {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 30%;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.servico:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+section {
+    padding: 80px 10%;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #003973;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #003973;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .servicos {
+        flex-direction: column;
+    }
+
+    .servico {
+        width: 100%;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}
